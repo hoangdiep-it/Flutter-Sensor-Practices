@@ -1,0 +1,30 @@
+# Các thư mục build của Flutter (rất nặng, không cần đưa lên GitHub)
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.pub/
+
+# Các file cấu hình của IDE (Android Studio, VS Code)
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Các file hệ thống
+.DS_Store
+Thumbs.db
+
+# Các file log
+*.log
+
+# Thư mục cấu hình của Android/iOS (tùy chọn)
+**/android/.gradle/
+**/android/local.properties
+**/android/app/src/main/res/generated/
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
